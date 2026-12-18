@@ -1,0 +1,122 @@
+{
+  "slug": "royal-lotus",
+  "pageViews": 0,
+  "settings": {
+    "defaultPalette": "royal-lotus",
+    "hashtag": "#AlexWedsTaylor",
+    "coupleQuote": "With the blessings of our families — Alex & Taylor.",
+    "hostPin": "1234"
+  },
+  "invite": {
+    "groomName": "Alex Morgan",
+    "groomFirst": "Alex",
+    "groomParents": "Jordan & Casey Morgan",
+    "brideName": "Taylor Avery",
+    "brideFirst": "Taylor",
+    "brideParents": "Riley & Jamie Avery",
+    "monogram": "AT",
+    "weddingDateDisplay": "SATURDAY, 12 JUNE 2027",
+    "weddingDateShort": "12 June 2027",
+    "weddingTime": "7:00 PM onwards",
+    "weddingIso": "2027-06-12T19:00:00+05:30",
+    "primaryVenue": "Lotus Pavilion, Example City",
+    "story": [
+      {
+        "year": "2020",
+        "date": "MAY 2020",
+        "title": "We First Met",
+        "description": "A chance introduction at a neighborhood bookshop started a new chapter."
+      },
+      {
+        "year": "2022",
+        "date": "OCTOBER 2022",
+        "title": "First Trip Together",
+        "description": "A weekend away became a favorite story to tell."
+      },
+      {
+        "year": "2026",
+        "date": "NOVEMBER 2026",
+        "title": "The Proposal",
+        "description": "A heartfelt question, a joyful answer, and two families celebrating together."
+      }
+    ],
+    "events": [
+      {
+        "id": "haldi",
+        "name": "Haldi",
+        "subtitle": "A joyful family gathering",
+        "dateTime": "Wed, 9 Jun 2027 · 10:00 AM",
+        "venue": "Garden Courtyard",
+        "dressCode": "Yellow"
+      },
+      {
+        "id": "mehndi",
+        "name": "Mehndi",
+        "subtitle": "Henna, folk songs and the sweetest of colours",
+        "dateTime": "Thu, 10 Jun 2027 · 4:00 PM",
+        "venue": "Lotus Pavilion",
+        "dressCode": "Green & Gold"
+      },
+      {
+        "id": "sangeet",
+        "name": "Sangeet",
+        "subtitle": "An evening of music, dance and family stories",
+        "dateTime": "Fri, 11 Jun 2027 · 7:00 PM",
+        "venue": "Lotus Pavilion",
+        "dressCode": "Festive Indo-Western"
+      },
+      {
+        "id": "wedding",
+        "name": "Wedding",
+        "subtitle": "Sacred pheras and divine vows before the holy fire",
+        "dateTime": "Sat, 12 Jun 2027 · 7:00 PM",
+        "venue": "Lotus Pavilion",
+        "dressCode": "Traditional Formal"
+      },
+      {
+        "id": "reception",
+        "name": "Reception",
+        "subtitle": "A grand evening to bless the newlyweds",
+        "dateTime": "Sun, 13 Jun 2027 · 8:00 PM",
+        "venue": "Lotus Pavilion",
+        "dressCode": "Formal"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "./assets/01.webp",
+        "title": "The Sacred Temple"
+      },
+      {
+        "src": "./assets/02.webp",
+        "title": "The Groom"
+      },
+      {
+        "src": "./assets/03.webp",
+        "title": "The Bride"
+      },
+      {
+        "src": "./assets/04.webp",
+        "title": "The Wedding Mandap"
+      },
+      {
+        "src": "./assets/05.webp",
+        "title": "Peacock Pavilion"
+      },
+      {
+        "src": "./assets/06.webp",
+        "title": "Royal Lotus Lake"
+      },
+      {
+        "src": "./assets/07.webp",
+        "title": "Golden Sunrise"
+      },
+      {
+        "src": "./assets/08.webp",
+        "title": "Heritage Palace"
+      }
+    ]
+  },
+  "rsvps": [],
+  "wishes": []
+}
